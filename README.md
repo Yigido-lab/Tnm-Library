@@ -1,6 +1,3 @@
-# Tnm-Library
-Steam, Epic Games, Microsoft Store ve Roblox oyunlarını tek ekranda toplayan Windows oyun kütüphanesi (C#)
-
 # TNM Library
 
 Bilgisayarındaki Steam, Epic Games, Microsoft Store ve Roblox oyunlarını tek ekranda gösteren Windows uygulaması.
