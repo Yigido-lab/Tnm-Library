@@ -14,4 +14,5 @@ Bilgisayarındaki Steam, Epic Games, Microsoft Store ve Roblox oyunlarını tek 
 1. Tamamını bir klasöre çıkar.
 2. `TNM Library.exe` dosyasını çalıştır.
 
-Windows 10/11 (64-bit) gerekir. Linux Yakında!
+Windows 10/11 (64-bit) gerekir.
+Linux Yakında!
